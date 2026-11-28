@@ -6,8 +6,8 @@
 3. Always ask "why"?
 
 ## String Notes
-1. If multiple strings concat is needed, use list and return "".join(list) to optimize SC
-   * [python.docs ref](https://docs.python.org/3.14/builtins/functions.html#sum:~:text=For%20some%20use%20cases%2C%20there%20are%20good%20alternatives%20to%20sum().%20The%20preferred%2C%20fast%20way%20to%20concatenate%20a%20sequence%20of%20strings%20is%20by%20calling%20%27%27.join(sequence).)
+1.Prefer "".join(list) over sum()/+= for string concat
+   * [python docs](https://docs.python.org/3.14/builtins/functions.html#sum:~:text=For%20some%20use%20cases%2C%20there%20are%20good%20alternatives%20to%20sum().%20The%20preferred%2C%20fast%20way%20to%20concatenate%20a%20sequence%20of%20strings%20is%20by%20calling%20%27%27.join(sequence).)
    
 ## Arrays (Lists) Notes
 
