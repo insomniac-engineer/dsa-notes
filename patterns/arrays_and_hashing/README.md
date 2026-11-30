@@ -232,7 +232,14 @@ Instead of sorting $O(nlogn)$ and comparing index == cur_val, simply return expe
 
 ### [15. 3Sum](https://leetcode.com/problems/3sum/description/)
 
-0. Intuition: it's the same 2 pointers problem with tweak.
-e.g. [-1,0,1,2,-1,-4]
-[ -4 -1 -1 0 1 2] - sorted list
+0. Intuition: sort the list, traverse through it, on each iteration move either l or r to find numbers that sum up to 0.
+1.  while i < **nums_len - 2**: bc we can only have triplet when there are space for 2 more addends
+2.  Complexity is $O(n^2)$ > $O(nlogn)
+3.  To remove duplicates add triplets to set (seen.add((nums[i], nums[j], nums[z]))), then return [list(_) for _ in seen]
+
+```code
+[-1,0,1,2,-1,-4] # nums.sort()
+[ -4 -1 -1 0 1 2] # move l and r pointers
       l.       r
+```
+
